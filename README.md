@@ -1,6 +1,6 @@
 # Free Nodes Radar · Máy chủ proxy miễn phí, kiểm tra mỗi 6 giờ
 
-> Cập nhật lần cuối: 2026-12-07 23:49 (UTC+07:00)
+> Cập nhật lần cuối: 2026-12-08 05:48 (UTC+07:00)
 
 Máy chủ V2Ray, VLESS, VMess, Shadowsocks, Trojan, Hysteria2 và AnyTLS miễn phí được thu thập từ các nguồn công khai. Mỗi ngày từng máy chủ được kiểm tra bằng cách mở Google qua chính nó, sau đó được đặt tên theo quốc gia và xếp hạng theo độ ổn định. Có sẵn link đăng ký cho Clash, v2rayN, v2rayNG, Shadowrocket, Hiddify và sing-box.
 
@@ -20,72 +20,72 @@ Sắp xếp theo tỷ lệ qua kiểm tra trong 28 lần gần nhất (tính t�
 
 | # | Máy chủ | Giao thức | Độ trễ 🇸🇬 Singapore | Độ trễ 🇩🇪 Đức | Tốc độ | Ổn định |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇸🇬 Singapore 15 | vmess | 65 ms | 584 ms | 32.21 MB/s | 28/28 |
-| 2 | 🇸🇬 Singapore 18 | vmess | 65 ms | 654 ms | 46.61 MB/s | 28/28 |
-| 3 | 🇸🇬 Singapore 06 | vmess | 69 ms | 527 ms | 42.06 MB/s | 28/28 |
-| 4 | 🇸🇬 Singapore 25 | ss | 76 ms | 803 ms | 47.56 MB/s | 28/28 |
-| 5 | 🇸🇬 Singapore 01 | hysteria2 | 80 ms | 377 ms | 5.85 MB/s | 28/28 |
-| 6 | 🇭🇰 Hong Kong 11 | hysteria2 | 147 ms | 500 ms | 1.01 MB/s | 28/28 |
-| 7 | 🇭🇰 Hong Kong 05 | hysteria2 | 153 ms | 459 ms | 0.93 MB/s | 28/28 |
-| 8 | 🇭🇰 Hong Kong 19 | hysteria2 | 163 ms | 636 ms | 0.93 MB/s | 28/28 |
-| 9 | 🇭🇰 Hong Kong 13 | hysteria2 | 170 ms | 548 ms | 2.21 MB/s | 28/28 |
-| 10 | 🇭🇰 Hong Kong 21 | hysteria2 | 179 ms | 657 ms | 0.9 MB/s | 28/28 |
-| 11 | 🇯🇵 Japan 01 | hysteria2 | 228 ms | 532 ms | 0.42 MB/s | 28/28 |
-| 12 | 🇹🇼 Taiwan 04 | hysteria2 | 246 ms | 476 ms | 6.88 MB/s | 28/28 |
-| 13 | 🇹🇼 Taiwan 05 | hysteria2 | 260 ms | 477 ms | 7.96 MB/s | 28/28 |
-| 14 | 🇯🇵 Japan 12 | ss | 269 ms | 867 ms | 12.2 MB/s | 28/28 |
-| 15 | 🇯🇵 Japan 38 | ss | 276 ms | — | 14.32 MB/s | 28/28 |
-| 16 | 🇯🇵 Japan 08 | ss | 289 ms | 803 ms | 14.18 MB/s | 28/28 |
-| 17 | 🇯🇵 Japan 28 | hysteria2 | 292 ms | 1,642 ms | 0.53 MB/s | 28/28 |
-| 18 | 🇹🇼 Taiwan 10 | hysteria2 | 295 ms | 572 ms | 9.99 MB/s | 28/28 |
-| 19 | 🇹🇼 Taiwan 14 | hysteria2 | 295 ms | 760 ms | 7.62 MB/s | 28/28 |
-| 20 | 🇹🇼 Taiwan 07 | hysteria2 | 301 ms | 507 ms | 10.2 MB/s | 28/28 |
-| 21 | 🇰🇷 South Korea 12 | hysteria2 | 320 ms | 708 ms | 0.7 MB/s | 28/28 |
-| 22 | 🇰🇷 South Korea 08 | hysteria2 | 323 ms | 669 ms | 0.77 MB/s | 28/28 |
-| 23 | 🇰🇷 South Korea 02 | hysteria2 | 331 ms | 620 ms | 2.48 MB/s | 28/28 |
-| 24 | 🇰🇷 South Korea 10 | hysteria2 | 339 ms | 693 ms | 1.3 MB/s | 28/28 |
-| 25 | 🇰🇷 South Korea 13 | hysteria2 | 363 ms | 716 ms | 1.53 MB/s | 28/28 |
-| 26 | 🇺🇸 United States 012 | hysteria2 | 432 ms | 348 ms | 6.95 MB/s | 28/28 |
-| 27 | 🇫🇷 France 01 | hysteria2 | 458 ms | 100 ms | 4.6 MB/s | 28/28 |
-| 28 | 🇫🇷 France 17 | hysteria2 | 510 ms | 193 ms | 4.61 MB/s | 28/28 |
-| 29 | 🇦🇺 Australia 02 | hysteria2 | 532 ms | 749 ms | 5.67 MB/s | 28/28 |
-| 30 | 🇳🇱 Netherlands 54 | hysteria2 | 537 ms | 462 ms | 1.49 MB/s | 28/28 |
+| 1 | 🇸🇬 Singapore 24 | ss | 62 ms | 801 ms | 67.64 MB/s | 28/28 |
+| 2 | 🇸🇬 Singapore 04 | ss | 65 ms | 564 ms | 37.45 MB/s | 28/28 |
+| 3 | 🇸🇬 Singapore 26 | ss | 86 ms | 870 ms | 44.9 MB/s | 28/28 |
+| 4 | 🇸🇬 Singapore 27 | ss | 92 ms | 972 ms | 28.52 MB/s | 28/28 |
+| 5 | 🇸🇬 Singapore 05 | vmess | 104 ms | 564 ms | 84.84 MB/s | 28/28 |
+| 6 | 🇭🇰 Hong Kong 12 | hysteria2 | 133 ms | 642 ms | 1.53 MB/s | 28/28 |
+| 7 | 🇭🇰 Hong Kong 06 | hysteria2 | 145 ms | 556 ms | 1.64 MB/s | 28/28 |
+| 8 | 🇭🇰 Hong Kong 25 | hysteria2 | 148 ms | 944 ms | 5.25 MB/s | 28/28 |
+| 9 | 🇭🇰 Hong Kong 21 | hysteria2 | 149 ms | 773 ms | 1.46 MB/s | 28/28 |
+| 10 | 🇭🇰 Hong Kong 07 | hysteria2 | 152 ms | 586 ms | 5.25 MB/s | 28/28 |
+| 11 | 🇹🇼 Taiwan 14 | hysteria2 | 189 ms | 918 ms | 1.52 MB/s | 28/28 |
+| 12 | 🇯🇵 Japan 38 | hysteria2 | 195 ms | 2,176 ms | 0.05 MB/s | 28/28 |
+| 13 | 🇯🇵 Japan 36 | hysteria2 | 196 ms | 1,635 ms | 0.52 MB/s | 28/28 |
+| 14 | 🇹🇼 Taiwan 03 | hysteria2 | 206 ms | 489 ms | 2.81 MB/s | 28/28 |
+| 15 | 🇹🇼 Taiwan 13 | hysteria2 | 235 ms | 859 ms | 1.51 MB/s | 28/28 |
+| 16 | 🇹🇼 Taiwan 10 | hysteria2 | 248 ms | 761 ms | 2.75 MB/s | 28/28 |
+| 17 | 🇹🇼 Taiwan 07 | hysteria2 | 256 ms | 517 ms | 1.28 MB/s | 28/28 |
+| 18 | 🇯🇵 Japan 11 | ss | 268 ms | 818 ms | 0.81 MB/s | 28/28 |
+| 19 | 🇯🇵 Japan 19 | ss | 270 ms | 964 ms | 0.05 MB/s | 28/28 |
+| 20 | 🇯🇵 Japan 16 | ss | 273 ms | 900 ms | 11.02 MB/s | 28/28 |
+| 21 | 🇰🇷 South Korea 13 | hysteria2 | 277 ms | 797 ms | 1.39 MB/s | 28/28 |
+| 22 | 🇰🇷 South Korea 10 | hysteria2 | 301 ms | 714 ms | 1.2 MB/s | 28/28 |
+| 23 | 🇫🇷 France 22 | hysteria2 | 382 ms | 208 ms | 7.11 MB/s | 28/28 |
+| 24 | 🇰🇷 South Korea 11 | hysteria2 | 383 ms | 777 ms | 1.94 MB/s | 28/28 |
+| 25 | 🇫🇷 France 35 | hysteria2 | 385 ms | 343 ms | 7.15 MB/s | 28/28 |
+| 26 | 🇫🇷 France 14 | hysteria2 | 389 ms | 163 ms | 4.28 MB/s | 28/28 |
+| 27 | 🇫🇷 France 06 | hysteria2 | 394 ms | 118 ms | 5.92 MB/s | 28/28 |
+| 28 | 🇫🇷 France 11 | hysteria2 | 398 ms | 138 ms | 6.62 MB/s | 28/28 |
+| 29 | 🇺🇸 United States 104 | hysteria2 | 407 ms | 648 ms | 6.42 MB/s | 28/28 |
+| 30 | 🇦🇺 Australia 02 | hysteria2 | 414 ms | 1,025 ms | 5.9 MB/s | 28/28 |
 
 ### Sao chép tất cả máy chủ
 
 Sao chép nội dung bên dưới, rồi chọn "Nhập từ clipboard" trong v2rayN hoặc v2rayNG. Shadowrocket tự nhận clipboard.
 
 ```text
-vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwNyIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICLwn4e48J+HrCBTaW5nYXBvcmUgMTUiLCAic25pIjogIi0tdjJyYXlucGx1cy0tdjJyYXlucGx1cy0tdjJyYXlucGx1cy0tIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9
-vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwMiIsICJhaWQiOiAwLCAiaG9zdCI6ICIxNDkuODguMjMuMjAyIiwgImlkIjogImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsICJuYW1lIjogIlNHIPCfh7jwn4esIHwgQFJheWRpa2FseCB8IDMyQzY1RSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAxODAwMCwgInBzIjogIvCfh7jwn4esIFNpbmdhcG9yZSAxOCIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiMTQ5Ljg4LjIzLjIwMiIsICJ0bHMiOiAibm9uZSIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=
-vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwNyIsICJhaWQiOiAwLCAiaG9zdCI6ICIxNDkuODguMjMuMjA3IiwgImlkIjogImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsICJuYW1lIjogIlNHIPCfh7jwn4esIHwgQFJheWRpa2FseCB8IDQ2OTJDRSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAxODAwMCwgInBzIjogIvCfh7jwn4esIFNpbmdhcG9yZSAwNiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiMTQ5Ljg4LjIzLjIwNyIsICJ0bHMiOiAibm9uZSIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@68.183.235.240:8080#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2025
-hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?insecure=1&sni=www.bing.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2001
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=google.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2011
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=css.rbxcdn.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2005
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=t.me#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2019
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.174:443?insecure=1&sni=202.146.222.174#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2013
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443/?insecure=1&sni=202.146.222.29#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2021
-hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2001
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=off#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2004
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=t.me#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2005
-ss://YWVzLTI1Ni1nY206MTIzNDU2QDQ3LjkxLjE4LjIwMjo1NTU1#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2012
-ss://YWVzLTI1Ni1nY206MTIzNDU2QDQ3LjI0NS4zMi4xMjk6NTU1NQ==#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2038
-ss://YWVzLTI1Ni1nY206MTIzNDU2QDguMjE2LjE1LjMwOjU1NTU=#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2008
-hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2028
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=www.bing.com#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2010
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2014
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=speedtest.tinkoff.ru#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2007
-hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?insecure=1&sni=152-67-200-82.liao.kdns.fr#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2012
-hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?insecure=1&sni=152.67.200.82#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2008
-hysteria2://maintell@152.70.237.123:2053?insecure=1&sni=152.70.237.123#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2002
-hysteria2://maintell@152.70.237.123:2053?insecure=1&sni=bing.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2010
-hysteria2://maintell@152.70.237.123:2053?insecure=1&sni=off#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2013
-hysteria2://AIcYjw5Oc9Rrrr9SGDUBbBIC@38.76.150.108:36712?insecure=1&sni=38.76.150.108#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20012
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1&sni=vpn-fr-001.fastervpn.world#%F0%9F%87%AB%F0%9F%87%B7%20France%2001
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1#%F0%9F%87%AB%F0%9F%87%B7%20France%2017
+ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@128.1.186.73:8080#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2024
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2004
+ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@68.183.235.240:8080#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2026
+ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@128.1.186.132:8080#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2027
+vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwNyIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICLwn4e48J+HrCBTaW5nYXBvcmUgMDUiLCAic25pIjogIi0tdjJyYXlucGx1cy0tdjJyYXlucGx1cy0tdjJyYXlucGx1cy0tIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=https3a2f2ft.me2fwangcai2efa3bfc3bcc3a1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2012
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=httpst.mewangcai2#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2006
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=t.me#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2025
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=whatsapp.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2021
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=vk.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2007
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?insecure=1#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2014
+hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2038
+hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1&sni=8.211.175.236#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2036
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=whatsapp.com#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2003
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?insecure=1&sni=160.187.100.109#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2013
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=speedtest.tinkoff.ru#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2010
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?insecure=1&sni=vpn-tw-002.fastervpn.world#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2007
+ss://YWVzLTEyOC1nY206QndscWg3R2NGQkAxNjguMTM4LjIwNS4xMDA6NTM3NTg=#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2011
+ss://YWVzLTI1Ni1nY206MTIzNDU2QDguMjE2LjkuMTU0OjU1NTU=#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2019
+ss://YWVzLTI1Ni1nY206MTIzNDU2QDQ3LjkxLjE2LjUwOjU1NTU=#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2016
+hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?insecure=1&sni=t.me#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2013
+hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?insecure=1&sni=www.bing.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2010
+hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=www.bing.com#%F0%9F%87%AB%F0%9F%87%B7%20France%2022
+hysteria2://3d7634af8cb2c6cb4bac1c0efad8b43d@152.67.200.82:50160?insecure=1&sni=google.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2011
+hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1#%F0%9F%87%AB%F0%9F%87%B7%20France%2035
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1&sni=13.36.234.11#%F0%9F%87%AB%F0%9F%87%B7%20France%2014
+hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=css.rbxcdn.com#%F0%9F%87%AB%F0%9F%87%B7%20France%2006
+hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=google.com#%F0%9F%87%AB%F0%9F%87%B7%20France%2011
+hysteria2://AIcYjw5Oc9Rrrr9SGDUBbBIC@38.76.150.108:36712?insecure=1&sni=38.76.150.108#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20104
 hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?insecure=1&obfs=salamander&obfs-password=b42d90fa667942aebc734d60&sni=hy2-au2.whuiy.xyz&mport=20000,20000-30000#%F0%9F%87%A6%F0%9F%87%BA%20Australia%2002
-hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2054
 ```
 
 ## Ngôn ngữ khác
