@@ -1,6 +1,6 @@
 # Free Nodes Radar · Máy chủ proxy miễn phí, kiểm tra mỗi 6 giờ
 
-> Cập nhật lần cuối: 2026-12-21 23:50 (UTC+07:00)
+> Cập nhật lần cuối: 2026-12-22 05:49 (UTC+07:00)
 
 Máy chủ V2Ray, VLESS, VMess, Shadowsocks, Trojan, Hysteria2 và AnyTLS miễn phí được thu thập từ các nguồn công khai. Mỗi ngày chúng tôi chọn một số máy chủ để thử truy cập Google, rồi đặt tên các máy chủ đạt yêu cầu theo quốc gia và xếp hạng theo độ ổn định. Có sẵn link đăng ký cho Clash, v2rayN, v2rayNG, Shadowrocket, Hiddify và sing-box.
 
@@ -20,72 +20,72 @@ Sắp xếp theo tỷ lệ qua kiểm tra trong 28 lần gần nhất (tính t�
 
 | # | Máy chủ | Giao thức | Độ trễ 🇸🇬 Singapore | Độ trễ 🇩🇪 Đức | Tốc độ | Ổn định |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇸🇬 Singapore 25 | vmess | 57 ms | — | 13.75 MB/s | 28/28 |
-| 2 | 🇸🇬 Singapore 18 | ss | 64 ms | 687 ms | 46.35 MB/s | 28/28 |
-| 3 | 🇸🇬 Singapore 26 | vmess | 68 ms | — | 70.99 MB/s | 28/28 |
-| 4 | 🇸🇬 Singapore 27 | vless | 77 ms | — | 42.51 MB/s | 28/28 |
-| 5 | 🇸🇬 Singapore 28 | vmess | 77 ms | — | 95.09 MB/s | 28/28 |
-| 6 | 🇲🇾 Malaysia 01 | ss | 173 ms | 615 ms | — | 28/28 |
-| 7 | 🇭🇰 Hong Kong 06 | hysteria2 | 179 ms | 577 ms | 8.86 MB/s | 28/28 |
-| 8 | 🇭🇰 Hong Kong 08 | hysteria2 | 191 ms | 602 ms | 1.94 MB/s | 28/28 |
-| 9 | 🇭🇰 Hong Kong 04 | hysteria2 | 192 ms | 468 ms | 2.02 MB/s | 28/28 |
-| 10 | 🇭🇰 Hong Kong 01 | hysteria2 | 209 ms | 453 ms | — | 28/28 |
-| 11 | 🇯🇵 Japan 03 | hysteria2 | 210 ms | 668 ms | 13.76 MB/s | 28/28 |
-| 12 | 🇭🇰 Hong Kong 09 | hysteria2 | 223 ms | 608 ms | 2.33 MB/s | 28/28 |
-| 13 | 🇯🇵 Japan 02 | hysteria2 | 245 ms | 583 ms | 15.58 MB/s | 28/28 |
-| 14 | 🇯🇵 Japan 01 | hysteria2 | 252 ms | 540 ms | — | 28/28 |
-| 15 | 🇯🇵 Japan 09 | hysteria2 | 284 ms | 855 ms | 11.52 MB/s | 28/28 |
-| 16 | 🇯🇵 Japan 21 | ss | 324 ms | 1,012 ms | 0.03 MB/s | 28/28 |
-| 17 | 🇰🇷 South Korea 01 | hysteria2 | 361 ms | 776 ms | 0.74 MB/s | 28/28 |
-| 18 | 🇰🇷 South Korea 03 | hysteria2 | 370 ms | 827 ms | 0.81 MB/s | 28/28 |
-| 19 | 🇳🇱 Netherlands 59 | hysteria2 | 409 ms | 371 ms | 6.33 MB/s | 28/28 |
-| 20 | 🇳🇱 Netherlands 01 | hysteria2 | 416 ms | 66 ms | — | 28/28 |
-| 21 | 🇳🇱 Netherlands 61 | hysteria2 | 420 ms | 397 ms | 5.84 MB/s | 28/28 |
-| 22 | 🇫🇷 France 27 | hysteria2 | 459 ms | 280 ms | 4.71 MB/s | 28/28 |
-| 23 | 🇳🇱 Netherlands 54 | hysteria2 | 479 ms | 344 ms | 5.45 MB/s | 28/28 |
-| 24 | 🇫🇷 France 12 | hysteria2 | 487 ms | 183 ms | 4.67 MB/s | 28/28 |
-| 25 | 🇮🇳 India 01 | hysteria2 | 487 ms | 531 ms | 3.21 MB/s | 28/28 |
-| 26 | 🇺🇸 United States 45 | hysteria2 | 495 ms | 600 ms | 1.49 MB/s | 28/28 |
-| 27 | 🇦🇺 Australia 01 | hysteria2 | 504 ms | 717 ms | 5.34 MB/s | 28/28 |
-| 28 | 🇫🇷 France 36 | hysteria2 | 512 ms | 325 ms | 4.72 MB/s | 28/28 |
-| 29 | 🇳🇱 Netherlands 34 | hysteria2 | 529 ms | 244 ms | 5.8 MB/s | 28/28 |
-| 30 | 🇺🇸 United States 07 | hysteria2 | 540 ms | 396 ms | 0.24 MB/s | 28/28 |
+| 1 | 🇸🇬 Singapore 25 | vmess | 71 ms | — | 106.86 MB/s | 28/28 |
+| 2 | 🇸🇬 Singapore 26 | vless | 71 ms | — | 52.83 MB/s | 28/28 |
+| 3 | 🇸🇬 Singapore 02 | hysteria2 | 78 ms | 424 ms | 27.87 MB/s | 28/28 |
+| 4 | 🇸🇬 Singapore 01 | hysteria2 | 88 ms | 361 ms | 7.07 MB/s | 28/28 |
+| 5 | 🇸🇬 Singapore 05 | hysteria2 | 91 ms | 565 ms | 29.28 MB/s | 28/28 |
+| 6 | 🇭🇰 Hong Kong 05 | hysteria2 | 147 ms | 592 ms | 7.02 MB/s | 28/28 |
+| 7 | 🇯🇵 Japan 03 | hysteria2 | 197 ms | 613 ms | 12.73 MB/s | 28/28 |
+| 8 | 🇯🇵 Japan 01 | hysteria2 | 211 ms | 516 ms | 0.37 MB/s | 28/28 |
+| 9 | 🇲🇾 Malaysia 01 | ss | 253 ms | 870 ms | 68.48 MB/s | 28/28 |
+| 10 | 🇭🇰 Hong Kong 06 | hysteria2 | 256 ms | 606 ms | 3.11 MB/s | 28/28 |
+| 11 | 🇭🇰 Hong Kong 01 | hysteria2 | 264 ms | 452 ms | 2.14 MB/s | 28/28 |
+| 12 | 🇯🇵 Japan 19 | ss | 267 ms | 1,127 ms | 12.8 MB/s | 28/28 |
+| 13 | 🇭🇰 Hong Kong 15 | trojan | 281 ms | 1,042 ms | 32.37 MB/s | 28/28 |
+| 14 | 🇭🇰 Hong Kong 07 | hysteria2 | 293 ms | 806 ms | 2.11 MB/s | 28/28 |
+| 15 | 🇮🇳 India 01 | hysteria2 | 309 ms | 314 ms | 13.83 MB/s | 28/28 |
+| 16 | 🇯🇵 Japan 10 | ss | 323 ms | 1,023 ms | — | 28/28 |
+| 17 | 🇯🇵 Japan 13 | ss | 323 ms | 1,045 ms | 0.04 MB/s | 28/28 |
+| 18 | 🇫🇷 France 01 | hysteria2 | 382 ms | 113 ms | 4.79 MB/s | 28/28 |
+| 19 | 🇰🇷 South Korea 02 | hysteria2 | 401 ms | 703 ms | 4.7 MB/s | 28/28 |
+| 20 | 🇫🇷 France 10 | hysteria2 | 402 ms | 362 ms | 1.29 MB/s | 28/28 |
+| 21 | 🇺🇸 United States 84 | anytls | 426 ms | 1,528 ms | 0.76 MB/s | 28/28 |
+| 22 | 🇳🇱 Netherlands 01 | hysteria2 | 439 ms | 68 ms | 1.25 MB/s | 28/28 |
+| 23 | 🇳🇱 Netherlands 62 | hysteria2 | 464 ms | 499 ms | 6.65 MB/s | 28/28 |
+| 24 | 🇫🇷 France 08 | hysteria2 | 476 ms | 360 ms | 0.47 MB/s | 28/28 |
+| 25 | 🇺🇸 United States 04 | hysteria2 | 493 ms | 432 ms | 0.3 MB/s | 28/28 |
+| 26 | 🇫🇷 France 02 | hysteria2 | 521 ms | 120 ms | 0.45 MB/s | 28/28 |
+| 27 | 🇫🇷 France 46 | hysteria2 | 528 ms | 591 ms | 4.97 MB/s | 28/28 |
+| 28 | 🇨🇦 Canada 06 | hysteria2 | 534 ms | 744 ms | 4.63 MB/s | 28/28 |
+| 29 | 🇦🇺 Australia 02 | trojan | 534 ms | 1,094 ms | 11.02 MB/s | 28/28 |
+| 30 | 🇦🇺 Australia 03 | trojan | 539 ms | 1,122 ms | 3.06 MB/s | 28/28 |
 
 ### Sao chép tất cả máy chủ
 
 Sao chép nội dung bên dưới, rồi chọn "Nhập từ clipboard" trong v2rayN hoặc v2rayNG. Shadowrocket tự nhận clipboard.
 
 ```text
-vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwNyIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICLwn4e48J+HrCBTaW5nYXBvcmUgMjUiLCAic25pIjogIi0tdjJyYXlucGx1cy0tdjJyYXlucGx1cy0tdjJyYXlucGx1cy0tIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg@68.183.227.45:8080?udp=1#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2018
-vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwNyIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJlY2giOiAiIiwgImZwIjogIiIsICJob3N0IjogIi8/VGVsZWdyYW0tLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIiIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBjcyI6ICIiLCAicG9ydCI6ICIxODAwMCIsICJwcXYiOiAiIiwgInBzIjogIvCfh7jwn4esIFNpbmdhcG9yZSAyNiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICJub25lIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAidmNuIjogIiJ9
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2027
-vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwNyIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICLwn4e48J+HrCBTaW5nYXBvcmUgMjgiLCAic25pIjogInRlbGVncmFtLWxldmlrb192MnJheSIsICJ0bHMiOiAiIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==
+vmess://eyJ2IjogbnVsbCwgInBzIjogIvCfh7jwn4esIFNpbmdhcG9yZSAyNSIsICJhZGQiOiAiMTQ5Ljg4LjIzLjIwNyIsICJwb3J0IjogMTgwMDAsICJpZCI6ICJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogbnVsbCwgImhvc3QiOiAid3cxMS5sZXZpa29namdmZGQuaXIiLCAiYWxwbiI6IG51bGwsICJwYXRoIjogIi8iLCAidGxzIjogIm5vbmUiLCAic25pIjogbnVsbCwgImZwIjogbnVsbCwgIm5hbWUiOiAiU0cg8J+HuPCfh6wgfCBAUmF5ZGlrYWx4IHwgQ0FGMzRGIn0=
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?Telegram---i10VPN&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2026
+hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@18.143.172.78:443?insecure=1&sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2002
+hysteria2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?insecure=1&sni=www.bing.com#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2001
+hysteria2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.215.138:443?insecure=1&sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2005
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-hk-004.fastervpn.world:443?insecure=1&sni=vpn-hk-004.fastervpn.world#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2005
+hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2003
+hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2001
 ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU@47.250.112.63:443?udp=1#%F0%9F%87%B2%F0%9F%87%BE%20Malaysia%2001
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@192.253.229.199:443?insecure=1&sni=vpn-hk-004.fastervpn.world#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2006
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=t.me#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2008
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=202.146.222.89#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2004
-hysteria2://eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ@152.32.254.68:5010?insecure=1&obfs=salamander&obfs-password=7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9&sni=152.32.254.68#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2001
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2003
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=off#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2009
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2002
-hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=129.225.181.46#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2001
-hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2009
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.190:5555#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2021
-hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=www.bing.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2001
-hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2003
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2059
-hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2001
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?insecure=1&sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2061
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1#%F0%9F%87%AB%F0%9F%87%B7%20France%2027
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=1&sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2054
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1&sni=vpn-fr-001.fastervpn.world#%F0%9F%87%AB%F0%9F%87%B7%20France%2012
+hysteria2://8294f130408299df8cab08c80bf6f819@24.233.8.109:443?insecure=1&obfs=salamander&obfs-password=c8827ab99e316c5bd414e21afa915ddf&sni=www.bing.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2006
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=vk.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2001
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.18.139:5555?udp=1#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2019
+trojan://UX82473651@185.14.47.138:443?sni=peaceful-lamprey.otter826.click&type=tcp&fp=chrome#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2015
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=off#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2007
 hysteria2://capadmf1d2526a%3AIsKN4g2zs8HJo5yTpNcg3YZ1@194.61.31.126:8446?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=NJGeudnh1XyVY5AB#%F0%9F%87%AE%F0%9F%87%B3%20India%2001
-hysteria2://gf1%3Agfhysteria2024@66.94.121.46:443?insecure=1&sni=www.broadcom.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2045
-hysteria2://b42d90fa667942aebc734d60@159.13.55.48:20000?obfs=salamander&obfs-password=b42d90fa667942aebc734d60&sni=hy2-au2.whuiy.xyz#%F0%9F%87%A6%F0%9F%87%BA%20Australia%2001
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1&sni=13.36.234.11#%F0%9F%87%AB%F0%9F%87%B7%20France%2036
-hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?insecure=1&sni=docs.blog-forme.ru#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2034
-hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2007
+ss://YWVzLTI1Ni1nY206MTIzNDU2QDQ3Ljc0LjQwLjc3OjU1NTU=#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2010
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.17.189:5555#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2013
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@13.36.234.11:443?insecure=1&sni=13.36.234.11#%F0%9F%87%AB%F0%9F%87%B7%20France%2001
+hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2002
+hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=css.rbxcdn.com#%F0%9F%87%AB%F0%9F%87%B7%20France%2010
+anytls://afacef5b14b6e315f63a996d@72.249.200.68:8443?security=tls&type=tcp&packetEncoding=none&sni=72.249.200.68&sub_tag=B006-260618&udp=1&username=afacef5b14b6e315f63a996d&disable_sni=true#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2084
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?insecure=1&sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2001
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2062
+hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=bing.com#%F0%9F%87%AB%F0%9F%87%B7%20France%2008
+hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2004
+hysteria2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=google.com#%F0%9F%87%AB%F0%9F%87%B7%20France%2002
+hysteria2://dongtaiwang.com@2001:bc8:32d7:17b::14:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20France%2046
+hysteria2://capadm0121188a%3AmF0JwWCUwwH2iVUJLhUfDL20@66.70.179.198:8446?sni=vpn.local&obfs=salamander&obfs-password=B50trH7TnbvvBsqf&insecure=1#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2006
+trojan://UX82473651@liked-doe.otter826.click:443?mux=1&allowInsecure=1&sni=liked-doe.otter826.click#%F0%9F%87%A6%F0%9F%87%BA%20Australia%2002
+trojan://UX82473651@liked-doe.otter826.click:443?sni=liked-doe.otter826.click&type=tcp&fp=chrome#%F0%9F%87%A6%F0%9F%87%BA%20Australia%2003
 ```
 
 ## Ngôn ngữ khác
